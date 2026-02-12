@@ -27,9 +27,10 @@ names_list = names.split(",")
 # Exercise 7: Get the first word from your string using indexes. Use the upper function to transform
 # the letters into uppercase. Create a new string that takes the uppercase word and the rest of the
 # original string.
-first_word = my_string.split()[0]
+first_space_index = my_string.find(" ")
+first_word = my_string[:first_space_index]
 first_word_upper = first_word.upper()
-rest_of_string = my_string[len(first_word):]
+rest_of_string = my_string[first_space_index:]
 updated_string = first_word_upper + rest_of_string
 
 # Exercise 8: Use string interpolation to print out a sentence that contains your number variable.
